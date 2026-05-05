@@ -1,0 +1,47 @@
+[
+  {
+    "id": 1,
+    "title": "Portfolio Website",
+    "description": "A modern personal portfolio built using React and SCSS with smooth animations.",
+    "tags": ["React", "SCSS", "Frontend"],
+    "image": "https://images.unsplash.com/photo-1521737604893-d14cc237f11d",
+    "demoLink": "https://react.dev/",
+    "repoLink": "https://github.com/facebook/react"
+  },
+  {
+    "id": 2,
+    "title": "Weather App",
+    "description": "Real-time weather forecasting app using OpenWeather API.",
+    "tags": ["JavaScript", "API", "CSS"],
+    "image": "https://images.unsplash.com/photo-1501973801540-537f08ccae7b",
+    "demoLink": "https://openweathermap.org/",
+    "repoLink": "https://github.com/"
+  },
+  {
+    "id": 3,
+    "title": "E-Commerce UI",
+    "description": "Frontend design of an e-commerce website with cart functionality.",
+    "tags": ["React", "UI", "Tailwind"],
+    "image": "https://images.unsplash.com/photo-1523275335684-37898b6baf30",
+    "demoLink": "https://tailwindcss.com/",
+    "repoLink": "https://github.com/tailwindlabs/tailwindcss"
+  },
+  {
+    "id": 4,
+    "title": "Chat Application",
+    "description": "Real-time chat app using WebSockets and Node.js backend.",
+    "tags": ["Node.js", "Socket.io", "Backend"],
+    "image": "https://images.unsplash.com/photo-1526374965328-7f61d4dc18c5",
+    "demoLink": "https://socket.io/",
+    "repoLink": "https://github.com/socketio/socket.io"
+  },
+  {
+    "id": 5,
+    "title": "Task Manager",
+    "description": "A productivity app to manage daily tasks with CRUD operations.",
+    "tags": ["React", "LocalStorage", "CRUD"],
+    "image": "https://images.unsplash.com/photo-1553877522-43269d4ea984",
+    "demoLink": "https://developer.mozilla.org/",
+    "repoLink": "https://github.com/"
+  }
+]

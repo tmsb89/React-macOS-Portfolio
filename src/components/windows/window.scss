@@ -1,0 +1,76 @@
+.window {
+    background-color: #060606;
+    border-radius: 0.75rem;
+    overflow: hidden;
+    height: 100%;
+    // display: flex;
+    // flex-direction: column;
+    color: rgb(168, 168, 168);
+    font-family: monospace;
+    font-weight: 500;
+
+    .nav {
+        padding-inline: 0.75rem;
+        padding-block: 0.5rem;
+        border-bottom: 2px solid rgba(245, 245, 245, 0.24);
+
+        display: flex;
+        align-items: center;
+
+        gap: 1.5rem;
+
+        .dots {
+            display: flex;
+            gap: 0.25rem;
+
+            .dot {
+                height: 15px;
+                width: 15px;
+                background-color: white;
+
+                border-radius: 50%;
+            }
+
+            .red {
+                background-color: #eb3535;
+                cursor: pointer;
+            }
+
+            .yellow {
+                background-color: rgb(247, 247, 81);
+                cursor: pointer;
+            }
+
+            .green {
+                background-color: rgb(27, 228, 0);
+                cursor: pointer;
+            }
+        }
+
+        // .title {
+        //     p {
+        //         color: rgb(168, 168, 168);
+        //         font-family: monospace;
+        //         font-weight: 500;
+        //         white-space: nowrap;
+        //     }
+        // }
+    }
+
+    .main-content {
+        // flex: 1;
+        // min-height: 0;
+        // overflow-y: auto;
+        height: 100%;
+    }
+
+    *::-webkit-scrollbar {
+        width: 8px;
+    }
+
+    *::-webkit-scrollbar-thumb {
+        background-color: rgba(168, 168, 168, 0.4);
+        border-radius: 4px;
+    }
+
+}
